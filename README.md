@@ -1,15 +1,14 @@
-# ![Portfolio](https://img.icons8.com/ios-filled/50/000000/portfolio.png) Suvro's Portfolio Website
+# Suvro's Portfolio Website
 
 Welcome to my **personal portfolio website**! This site showcases my journey, skills, projects, and case studies as a **frontend developer** with expertise in modern web technologies, UI/UX design, data analysis, and product strategy.  
 
-## 🌟 About Me
+##  About Me
 
 - Creative **Frontend Developer** with a passion for **modern UI/UX**, **interactive animations**, and **data-driven insights**.  
 - Focused on building **immersive, responsive web experiences** and **analyzing product-user interactions**.  
 
 
-## 💼 Skills & Expertise
-
+##  Skills & Expertise
 ### **Expertise Areas**
 - Frontend Development  
 - UI/UX Design  
@@ -22,31 +21,30 @@ Welcome to my **personal portfolio website**! This site showcases my journey, sk
 - **Design & Tools:** Figma, Git & GitHub, Google Analytics, Excel, Power BI  
 
 
-## 📂 Featured Projects
-
-### **1️⃣ StatMaster CLI**
+## Featured Projects
+### **1️. StatMaster CLI**
 A Python CLI tool to calculate **Mean, Median, Mode, and Range** for arrays.  
 Built for practicing **DSA concepts** including arrays, sorting, binary search, and prefix sums.  
 
 **Tech:** Python | CLI | DSA  
 
 
-### **2️⃣ Three-Body Problem Interactive**
+### **2️. Three-Body Problem Interactive**
 An immersive web experience simulating **complex orbital dynamics** inspired by Liu Cixin's *The Three-Body Problem*.  
 
 **Tech:** Three.js | Next.js | GSAP | Framer Motion | Tailwind CSS  
 
 
-### **3️⃣ EdTech Engagement Dashboard**
+### **3️. EdTech Engagement Dashboard**
 A **data-driven dashboard** analyzing student engagement in EdTech platforms.  
 Visualizes metrics like course completion, time spent, gamification impact, and retention trends.  
 
 **Tech:** Next.js | Chart.js | Python | PostgreSQL  
 
 
-## 📈 Case Studies
+##  Case Studies
 
-### **Global Consumer Loyalty in Food Delivery Apps** (3 months, Solo Project)  
+### **1. Global Consumer Loyalty in Food Delivery Apps** (3 months, Solo Project)  
 **Challenge:** Understanding loyalty drivers across Indian & international users  
 **Solution:** Conducted a **global survey (150+ responses)** and analyzed consumer behavior trends  
 **Results:**  
@@ -56,7 +54,7 @@ Visualizes metrics like course completion, time spent, gamification impact, and 
 **Impact:** 40+% Engagement | 60+% Performance | 4.8/5 Satisfaction  
 
 
-### **UPI Cashback Systems & Consumer Retention** (2 months, Solo Project)  
+### **2. UPI Cashback Systems & Consumer Retention** (2 months, Solo Project)  
 **Challenge:** Platforms struggled to balance cashback promotions with long-term retention  
 **Solution:** Compared effectiveness of cashback vs. loyalty points through **consumer analysis**  
 **Results:**  
@@ -64,7 +62,7 @@ Visualizes metrics like course completion, time spent, gamification impact, and 
 - Recommended **tiered loyalty programs** for sustainable retention  
 
 
-### **EdTech Product Preferences & Digital Learning Ecosystems** (Ongoing, Solo Project)  
+### **3. EdTech Product Preferences & Digital Learning Ecosystems** (Ongoing, Solo Project)  
 **Challenge:** High user churn due to similar features and poor differentiation  
 **Solution:** Researched **student preferences on engagement, pricing, and learning outcomes**  
 **Results:**  
@@ -72,7 +70,7 @@ Visualizes metrics like course completion, time spent, gamification impact, and 
 - Suggested **freemium + modular subscription model** for growth  
 
 
-## 🚀 Getting Started
+##  Getting Started
 
 Clone the repository and view the portfolio locally:
 
